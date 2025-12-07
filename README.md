@@ -19,6 +19,9 @@ This project helps users add, delete, and manage daily tasks easily with a minim
 
 ⚡ Fast and lightweight
 
+
+
+
 🛠️ Technologies Used
 
 HTML5
@@ -36,6 +39,9 @@ LocalStorage API
 │── script.js
 └── README.md
 
+
+
+
 🚀 How to Run the Project
 
 Clone or download the project
@@ -43,6 +49,9 @@ Clone or download the project
 Open index.html in any browser
 
 Start adding your tasks!
+
+
+
 
 🔮 Future Improvements
 
@@ -57,6 +66,8 @@ Categories / Filters
 Login system with database
 
 Sound & animations
+
+
 
 🤝 Contributing
 
